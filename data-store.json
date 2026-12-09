@@ -1,0 +1,245 @@
+{
+  "users": [
+    {
+      "id": "7792ef86-e88c-4db7-a887-28a21d5b520b",
+      "name": "System Admin",
+      "email": "admin@medicalrag.com",
+      "passwordHash": "7a8dfc3acfee4421ed222696b2d27b36:7a097a649c49c0b9489c44b04e6fd3c7ab7a32451adcbeac05c01b169dfe2006a49aa52b6f1ec4a5911ddd07a765e024837fc26e2ddbfb1d263aba922320afe5",
+      "role": "admin",
+      "createdAt": "2026-11-25T17:16:04.408Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "ef4f406d-1348-41a3-9d0d-6156873c4bde",
+      "userId": "7792ef86-e88c-4db7-a887-28a21d5b520b",
+      "fileName": "Screenshot 2026-11-25 194121.png",
+      "fileType": "image/png",
+      "fileSize": 158378,
+      "uploadDate": "2026-11-25T17:18:08.433Z",
+      "rawText": "Here is the extracted and structured text from the medical lab report:\n\n---\n\n### **Patient Information**\n* **Patient Name:** Mr. Saubhik Bhaumik\n* **Age / Sex:** 27 YRS / M\n* **Referred By:** Self\n* **Registration No.:** 1001\n* **Registered / Reported Date:** 17/10/2024\n\n---\n\n### **HAEMATOLOGY: COMPLETE BLOOD COUNT (CBC)**\n\n| Test Description | Result Value | Flag | Unit | Reference Range |\n| :--- | :--- | :--- | :--- | :--- |\n| **HEMOGLOBIN** | 15 | | g/dl | 13 - 17 |\n| **TOTAL LEUKOCYTE COUNT** | 5,100 | | cumm | 4,800 - 10,800 |\n| **DIFFERENTIAL LEUCOCYTE COUNT** | | | | |\n| • NEUTROPHILS | 79 | | % | 40 - 80 |\n| • LYMPHOCYTE | 18 | **L** | % | 20 - 40 |\n| • EOSINOPHILS | 1 | | % | 1 - 6 |\n| • MONOCYTES | 1 | **L** | % | 2 - 10 |\n| • BASOPHILS | 1 | | % | < 2 |\n| **PLATELET COUNT** | 3.5 | | lakhs/cumm | 1.5 - 4.1 |\n| **TOTAL RBC COUNT** | 5 | | million/cumm | 4.5 - 5.5 |\n| **HEMATOCRIT VALUE, HCT** | 42 | | % | 40 - 50 |\n| **MEAN CORPUSCULAR VOLUME, MCV** | 84.0 | | fL | 83 - 101 |\n| **MEAN CELL HAEMOGLOBIN, MCH** | 30.0 | | Pg | 27 - 32 |\n| **MEAN CELL HAEMOGLOBIN CON, MCHC** | 35.7 | **H** | % | 31.5 - 34.5 |\n\n*(Flags: **L** = Below reference range, **H** = Above reference range)*\n\n---\n\n### **Clinical Notes**\nA complete blood count (CBC) is used to evaluate overall health and detect a wide range of disorders, including anemia, infection, and leukemia. There have been some reports of WBC and platelet counts being lower in venous blood than in capillary blood samples, although still within these reference ranges.\n\n#### **Reference: Possible Causes of Abnormal Parameters**\n\n* **RBC, Hb, or HCT**\n  * **High:** Dehydration, polycythemia, shock, chronic hypoxia\n  * **Low:** Anemia, thalassemia, and other hemoglobinopathies\n\n* **MCV**\n  * **High:** Macrocytic anemia, liver disease\n  * **Low:** Microcytic anemia\n\n* **WBC**\n  * **High:** Acute stress, infection, malignancies\n  * **Low:** Sepsis, marrow hypoplasia\n\n* **Platelets**\n  * **High:** Risk of thrombosis\n  * **Low:** Risk of bleeding",
+      "status": "completed",
+      "analysis": {
+        "patientInfo": {
+          "age": "27 YRS",
+          "date": "17/10/2024",
+          "gender": "M",
+          "name": "Mr. Saubhik Bhaumik"
+        },
+        "diagnosis": "Mildly elevated MCHC with slightly low lymphocyte and monocyte percentages, but otherwise stable CBC parameters.",
+        "labResults": [
+          {
+            "name": "HEMOGLOBIN",
+            "value": 15,
+            "unit": "g/dl",
+            "referenceRange": "13 - 17",
+            "status": "normal",
+            "explanation": "Hemoglobin levels are within the normal range, indicating adequate oxygen-carrying capacity."
+          },
+          {
+            "name": "TOTAL LEUKOCYTE COUNT",
+            "value": 5100,
+            "unit": "cumm",
+            "referenceRange": "4,800 - 10,800",
+            "status": "normal",
+            "explanation": "Total white blood cell count is normal, indicating no overall elevation or drop in immune cells."
+          },
+          {
+            "name": "NEUTROPHILS",
+            "value": 79,
+            "unit": "%",
+            "referenceRange": "40 - 80",
+            "status": "normal",
+            "explanation": "Neutrophil percentage is within the normal reference range."
+          },
+          {
+            "name": "LYMPHOCYTE",
+            "value": 18,
+            "unit": "%",
+            "referenceRange": "20 - 40",
+            "status": "abnormal",
+            "explanation": "Lymphocyte percentage is slightly below the lower reference limit."
+          },
+          {
+            "name": "EOSINOPHILS",
+            "value": 1,
+            "unit": "%",
+            "referenceRange": "1 - 6",
+            "status": "normal",
+            "explanation": "Eosinophil percentage is within normal limits."
+          },
+          {
+            "name": "MONOCYTES",
+            "value": 1,
+            "unit": "%",
+            "referenceRange": "2 - 10",
+            "status": "abnormal",
+            "explanation": "Monocyte percentage is slightly below the normal reference range."
+          },
+          {
+            "name": "BASOPHILS",
+            "value": 1,
+            "unit": "%",
+            "referenceRange": "< 2",
+            "status": "normal",
+            "explanation": "Basophil percentage is within normal limits."
+          },
+          {
+            "name": "PLATELET COUNT",
+            "value": 3.5,
+            "unit": "lakhs/cumm",
+            "referenceRange": "1.5 - 4.1",
+            "status": "normal",
+            "explanation": "Platelet count is normal, supporting normal blood clotting capacity."
+          },
+          {
+            "name": "TOTAL RBC COUNT",
+            "value": 5,
+            "unit": "million/cumm",
+            "referenceRange": "4.5 - 5.5",
+            "status": "normal",
+            "explanation": "Red blood cell count is healthy and within normal parameters."
+          },
+          {
+            "name": "HEMATOCRIT VALUE, HCT",
+            "value": 42,
+            "unit": "%",
+            "referenceRange": "40 - 50",
+            "status": "normal",
+            "explanation": "Percentage of blood volume composed of red blood cells is normal."
+          },
+          {
+            "name": "MEAN CORPUSCULAR VOLUME, MCV",
+            "value": 84,
+            "unit": "fL",
+            "referenceRange": "83 - 101",
+            "status": "normal",
+            "explanation": "Average size of red blood cells is within normal bounds."
+          },
+          {
+            "name": "MEAN CELL HAEMOGLOBIN, MCH",
+            "value": 30,
+            "unit": "Pg",
+            "referenceRange": "27 - 32",
+            "status": "normal",
+            "explanation": "Average amount of hemoglobin inside a red blood cell is normal."
+          },
+          {
+            "name": "MEAN CELL HAEMOGLOBIN CON, MCHC",
+            "value": 35.7,
+            "unit": "%",
+            "referenceRange": "31.5 - 34.5",
+            "status": "abnormal",
+            "explanation": "Concentration of hemoglobin in red blood cells is slightly elevated."
+          }
+        ],
+        "prescription": "No active medications prescribed in this report.",
+        "doctorNotes": "A complete blood count (CBC) is used to evaluate overall health and detect a wide range of disorders. Note that WBC and platelet counts may be slightly lower in venous blood than in capillary blood samples.",
+        "recommendations": "Correlate lab results with clinical symptoms. Consider a repeat CBC in a few weeks or consult a physician if any signs of fatigue or infection develop.",
+        "specialists": [
+          "General Physician",
+          "Hematologist"
+        ],
+        "simpleSummary": "Your blood count is generally healthy, with minor variations in lymphocyte, monocyte, and MCHC levels.",
+        "detailedSummary": "The Complete Blood Count for Mr. Saubhik Bhaumik shows normal primary hematological parameters including hemoglobin (15 g/dl), total leukocyte count (5,100 cumm), RBC count (5 million/cumm), and platelet count (3.5 lakhs/cumm). Minor differential abnormalities include mild lymphopenia (18%) and monocytopenia (1%), alongside a slightly elevated MCHC (35.7%). These findings are mostly non-specific and generally benign in the absence of clinical symptoms.",
+        "patientFriendlySummary": "Hello Mr. Bhaumik, your overall blood test results look very good and healthy. Your main red blood cell, white blood cell, and platelet counts are all normal. There are just minor variations in a couple of specific cell types (lymphocytes, monocytes, and MCHC), which are typically nothing to worry about. If you feel completely fine, no urgent action is needed, but you can share these results with your doctor during your next visit."
+      }
+    }
+  ],
+  "reportChunks": [
+    {
+      "id": "27e5a6c2-ac3a-4413-92c2-b2dd2f7d10eb",
+      "reportId": "ef4f406d-1348-41a3-9d0d-6156873c4bde",
+      "userId": "7792ef86-e88c-4db7-a887-28a21d5b520b",
+      "pageNumber": 1,
+      "chunkNumber": 1,
+      "text": "Here is the extracted and structured text from the medical lab report: --- ### **Patient Information** * **Patient Name:** Mr. Saubhik Bhaumik * **Age / Sex:** 27 YRS / M * **Referred By:** Self * **Registration No.:** 1001 * **Registered / Reported Date:** 17/10/2024 --- ### **HAEMATOLOGY: COMPLETE BLOOD COUNT (CBC)** | Test Description | Result Value | Flag | Unit | Reference Range | | :--- | :--- | :--- | :--- | :--- | | **HEMOGLOBIN** | 15 | | g/dl | 13 - 17 | | **TOTAL LEUKOCYTE COUNT** | 5,100 | | cumm | 4,800 - 10,800 | | **DIFFERENTIAL LEUCOCYTE COUNT** | | | | | | • NEUTROPHILS | 79 | | % | 40 - 80 | | • LYMPHOCYTE | 18 | **L** | % | 20 - 40 | | • EOSINOPHILS | 1 | | % | 1 - 6 | | • MONOCYTES | 1 | **L** | % | 2 - 10 | | • BASOPHILS | 1 | | % | < 2 | | **PLATELET COUNT** | 3.5 | | lakhs/cumm | 1.5 - 4.1 | | **TOTAL RBC COUNT** | 5 | | million/cumm | 4.5 - 5.5 | | **HEMATOCRIT VALUE, HCT** | 42 | | % | 40 - 50 | | **MEAN CORPUSCULAR VOLUME, MCV** | 84.0 | | fL | 83 - 101 | | **MEAN CELL HAEMOGLOBIN, MCH** | 30.0 | | Pg | 27 - 32 | | **MEAN CELL HAEMOGLOBIN CON, MCHC** | 35.7 | **H** | % | 31.5 - 34.5 | *(Flags: **L** = Below reference range, **H** = Above reference range)* --- ### **Clinical Notes** A complete blood count (CBC) is used to evaluate overall health and detect a wide range of disorders, including anemia, infection, and leukemia. There have been some reports of WBC and platelet counts being lower in venous blood than in capillary blood samples, although still within these reference ranges. #### **Reference: Possible Causes of Abnormal Parameters** * **RBC, Hb, or HCT** * **High:** Dehydration, polycythemia, shock, chronic hypoxia * **Low:** Anemia, thalassemia, and other hemoglobinopathies * **MCV** * **High:** Macrocytic anemia, liver disease * **Low:** Microcytic anemia * **WBC** * **High:** Acute stress, infection, malignancies * **Low:** Sepsis, marrow hypoplasia * **Platelets** * **High:** Risk of thrombosis * **Low:** Risk of bleeding",
+      "embedding": [
+        0.3803921568627451,
+        -0.5529411764705883,
+        0.019607843137254832,
+        -0.15294117647058825,
+        0.26274509803921564,
+        -0.4980392156862745,
+        0.4274509803921569,
+        0.0980392156862746,
+        0.19999999999999996,
+        -0.8431372549019608,
+        0.1450980392156862,
+        -1,
+        -0.21568627450980393,
+        0.7882352941176471,
+        -0.788235294117647,
+        0.6862745098039216,
+        0.8588235294117648,
+        0.6313725490196078,
+        -0.4117647058823529,
+        0.5450980392156863,
+        0.10588235294117654,
+        -0.8745098039215686,
+        0.8745098039215686,
+        -0.24705882352941178,
+        -0.11372549019607847,
+        0.5294117647058822,
+        0.11372549019607847,
+        -0.8745098039215686,
+        -0.07450980392156858,
+        0.4745098039215687,
+        0.4509803921568627,
+        0.13725490196078427
+      ]
+    }
+  ],
+  "chats": [],
+  "messages": [],
+  "settings": [
+    {
+      "userId": "7792ef86-e88c-4db7-a887-28a21d5b520b",
+      "theme": "dark",
+      "chunkSize": 512,
+      "language": "en"
+    }
+  ],
+  "logs": [
+    {
+      "id": "1e0a34e0-1ff1-47e5-ab20-731a5e26e185",
+      "userId": "7792ef86-e88c-4db7-a887-28a21d5b520b",
+      "action": "user_login",
+      "details": "User logged in: System Admin",
+      "timestamp": "2026-11-25T17:56:59.235Z",
+      "type": "info"
+    },
+    {
+      "id": "6d93be67-244e-4b68-a81d-8eac3b600370",
+      "userId": "7792ef86-e88c-4db7-a887-28a21d5b520b",
+      "action": "user_login",
+      "details": "User logged in: System Admin",
+      "timestamp": "2026-11-25T17:55:45.208Z",
+      "type": "info"
+    },
+    {
+      "id": "b9328c19-4da5-4419-8a07-3a64197e99fb",
+      "userId": "7792ef86-e88c-4db7-a887-28a21d5b520b",
+      "action": "report_processed",
+      "details": "Report \"Screenshot 2026-11-25 194121.png\" processed and RAG indexed successfully",
+      "timestamp": "2026-11-25T17:23:37.937Z",
+      "type": "info"
+    },
+    {
+      "id": "d99462c1-642f-4e3e-964b-15458253d83a",
+      "userId": "7792ef86-e88c-4db7-a887-28a21d5b520b",
+      "action": "report_upload",
+      "details": "Uploaded file: Screenshot 2026-11-25 194121.png (158378 bytes)",
+      "timestamp": "2026-11-25T17:18:08.433Z",
+      "type": "info"
+    },
+    {
+      "id": "fa1d6c8c-84b4-4cd7-a7cd-88d4c61a69b1",
+      "userId": "7792ef86-e88c-4db7-a887-28a21d5b520b",
+      "action": "user_login",
+      "details": "User logged in: System Admin",
+      "timestamp": "2026-11-25T17:17:51.613Z",
+      "type": "info"
+    }
+  ]
+}
